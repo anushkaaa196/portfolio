@@ -1,0 +1,48 @@
+# Resume & Personal CV Documents
+resume.pdf
+*resume*.pdf
+*Resume*.pdf
+*CV*.pdf
+*cv*.pdf
+assets/resume.pdf
+
+# Private Research Manuscript & Source Documents
+*.docx
+*.doc
+assets/projects/gesture-car/research/
+
+# Un-anonymized Original Screenshots / Photographs (privacy-safe copies are tracked instead)
+assets/projects/repright-ai/screenshots/repright-nutrition-dashboard.png
+assets/projects/anti-theft/screenshots/anti-theft-model-overview.jpeg
+
+# Unused Replaced Placeholder Illustrations
+assets/projects/repright-ai.png
+assets/projects/spotify-deck.png
+assets/projects/gesture-car.png
+assets/projects/smart-anti-theft.png
+
+# Secrets & Environment Files
+*.env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs, Backups & Temporary Files
+*.log
+*.tmp
+*.bak
+*.backup
+*.old
+
+# OS & IDE Metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies & Caches
+node_modules/
+__pycache__/
+*.pyc
