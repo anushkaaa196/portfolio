@@ -396,9 +396,6 @@
   const lightboxPrevBtn = document.getElementById('lightbox-prev');
   const lightboxNextBtn = document.getElementById('lightbox-next');
 
-  const resumeStatusNote = document.getElementById('resume-status-note');
-  const resumeTriggers = document.querySelectorAll('[data-resume-trigger]');
-
   const contactForm = document.getElementById('contact-form');
   const formFeedback = document.getElementById('form-feedback');
 
@@ -571,43 +568,6 @@
   }
 
   initPointerMicroInteractions();
-
-  // =========================================================================
-  // VERIFY RESUME PDF EXISTS BEFORE SHOWING DOWNLOAD LINKS
-  // =========================================================================
-  async function verifyResumePdf() {
-    if (window.location.protocol === 'file:') {
-      if (resumeStatusNote) {
-        resumeStatusNote.textContent = 'Ready for download: Anushka_Raj_Resume.pdf';
-      }
-      return;
-    }
-
-    try {
-      const response = await fetch('assets/resume.pdf', { method: 'HEAD' });
-      if (response.ok) {
-        resumeTriggers.forEach((link) => {
-          link.hidden = false;
-        });
-        if (resumeStatusNote) {
-          resumeStatusNote.textContent = 'Verified PDF ready · Anushka_Raj_Resume.pdf';
-        }
-      } else {
-        resumeTriggers.forEach((link) => {
-          link.hidden = true;
-        });
-        if (resumeStatusNote) {
-          resumeStatusNote.textContent = 'Resume PDF (assets/resume.pdf) could not be found.';
-        }
-      }
-    } catch (_error) {
-      if (resumeStatusNote) {
-        resumeStatusNote.textContent = 'Ready for download: Anushka_Raj_Resume.pdf';
-      }
-    }
-  }
-
-  verifyResumePdf();
 
   // =========================================================================
   // MODAL HELPERS & INTERACTIVE PROJECT DETAIL MODAL

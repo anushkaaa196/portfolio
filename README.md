@@ -17,7 +17,7 @@ Personal developer portfolio built with **HTML5**, **CSS3**, and **Vanilla JavaS
 - **Design System:** Midnight Navy (`#0B0D19`), Glass Obsidian (`#131627`), Secondary Surface (`#181C33`), Neon Cyber Cyan (`#00F0FF`), Hyper Violet (`#8B5CF6`), Spring Lime (`#39FF14`), and Electric Magenta (`#FF2A85`).
 - **Atmosphere & Glassmorphism:** Ambient radial gradient orbs, subtle grid depth, `backdrop-filter: blur(12px)` surfaces, and cyan-to-violet glow-rim cards.
 - **Sticky Glass Navigation:** Floating navbar with active section highlighting, `scroll-margin-top` offset for clean section anchoring, and a responsive mobile drawer.
-- **Real Portrait & Resume Integration:** Displays `assets/profile.jpeg` with centered facial framing (`object-fit: cover`) and connects `assets/resume.pdf` directly to all **Download Resume** buttons (`Anushka_Raj_Resume.pdf`), verified via `HEAD` request when served over HTTP.
+- **Real Portrait & Resume Request Workflow:** Displays `assets/profile.jpeg` with centered facial framing (`object-fit: cover`) and replaces public PDF downloads with **Request Resume** `mailto:56anushkaa@gmail.com` links so visitors can request a copy directly via email.
 - **Asymmetric 6-Project Showcase:**
   1. **RepRight AI** — AI-Powered Exercise Form Analysis (`Python`, `OpenCV`, `YOLOv8`, `PyTorch`, `CustomTkinter`)
   2. **University Lost and Found Portal** (`HTML`, `CSS`, `JavaScript`, `MongoDB`, `MySQL`)
@@ -38,7 +38,6 @@ WebDevlopment/
 ├── README.md
 └── assets/
     ├── profile.jpeg
-    ├── resume.pdf
     └── projects/
         ├── repright-ai.png
         ├── lost-found.png

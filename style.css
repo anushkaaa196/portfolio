@@ -1609,7 +1609,7 @@ pre {
   max-width: 680px;
 }
 
-.resume-pdf-icon {
+.resume-doc-icon {
   position: relative;
   width: 68px;
   height: 68px;
@@ -1623,7 +1623,7 @@ pre {
   flex-shrink: 0;
 }
 
-.pdf-badge {
+.doc-badge {
   position: absolute;
   bottom: -6px;
   right: -6px;
@@ -1649,10 +1649,14 @@ pre {
   margin-bottom: 0.65rem;
 }
 
-.resume-status-note {
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  color: var(--accent-lime);
+.resume-helper-text {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.hero-resume-helper {
+  margin-top: -1.15rem;
+  margin-bottom: 1.75rem;
 }
 
 /* ==========================================================================
@@ -2055,23 +2059,6 @@ pre {
   flex-wrap: wrap;
   gap: 0.85rem;
   margin-top: 1.35rem;
-}
-
-.resume-placeholder-box {
-  padding: 1rem 1.2rem;
-  border-radius: var(--radius-md);
-  background: var(--surface-secondary);
-  border: 1px solid var(--border-subtle);
-  font-size: 0.9rem;
-  color: var(--text-secondary);
-}
-
-.resume-placeholder-box ol {
-  list-style: decimal;
-  padding-left: 1.2rem;
-  margin-top: 0.5rem;
-  display: grid;
-  gap: 0.35rem;
 }
 
 /* ==========================================================================
