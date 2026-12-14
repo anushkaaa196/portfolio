@@ -1,6 +1,6 @@
 # Anushka Raj — Developer Portfolio
 
-Personal developer portfolio built with **HTML5**, **CSS3**, and **Vanilla JavaScript** for the **CodSoft Web Development Internship – Level 1, Task 1**.
+Personal developer portfolio built with **HTML5**, **CSS3**, and **Vanilla JavaScript** .
 
 ## Profile Summary
 
